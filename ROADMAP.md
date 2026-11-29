@@ -96,10 +96,10 @@ Claude Code에는 `@ROADMAP.md D3 진행하자`처럼 날짜 라벨(D1~D9)로 �
 
 **D2 · 11/29(일), 3시간: 권한과 역할 + 비교 노트**
 
-- [ ] NetRole/RemoteRole, HasAuthority, IsLocallyControlled를 실험 액터로 확인
-- [ ] Relevancy, NetUpdateFrequency, Dormancy는 개념만 정리
-- [ ] 노트 1페이지: "별도 C++ 서버 vs 언리얼 데디 차이"
-- [ ] AI 실패 노트 1건 이상
+- [x] NetRole/RemoteRole, HasAuthority, IsLocallyControlled를 실험 액터로 확인
+- [x] Relevancy, NetUpdateFrequency, Dormancy는 개념만 정리
+- [x] 노트 1페이지: "별도 C++ 서버 vs 언리얼 데디 차이"
+- [x] AI 실패 노트 1건 이상
 - [ ] 1주차 주간 일지 (노션)
 
 ### 2주차 · 11/30(월)~12/6(일): Lyra 구조 → GAS → 예측 → 디버깅
