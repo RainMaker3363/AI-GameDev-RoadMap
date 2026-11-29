@@ -100,7 +100,7 @@ Claude Code에는 `@ROADMAP.md D3 진행하자`처럼 날짜 라벨(D1~D9)로 �
 - [x] Relevancy, NetUpdateFrequency, Dormancy는 개념만 정리
 - [x] 노트 1페이지: "별도 C++ 서버 vs 언리얼 데디 차이"
 - [x] AI 실패 노트 1건 이상
-- [ ] 1주차 주간 일지 (노션)
+- [x] 1주차 주간 일지 (노션)
 
 ### 2주차 · 11/30(월)~12/6(일): Lyra 구조 → GAS → 예측 → 디버깅
 
