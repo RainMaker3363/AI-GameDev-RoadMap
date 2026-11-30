@@ -106,8 +106,8 @@ Claude Code에는 `@ROADMAP.md D3 진행하자`처럼 날짜 라벨(D1~D9)로 �
 
 **D3 · 11/30(월), 2시간: Lyra 시작 흐름**
 
-- [ ] Experience → PawnData → Init State를 브레이크포인트로 추적
-- [ ] 폰 초기화 단계와 입력 바인딩 시점 정리
+- [x] Experience → PawnData → Init State를 브레이크포인트로 추적
+- [x] 폰 초기화 단계와 입력 바인딩 시점 정리
 
 **D4 · 12/1(화), 2시간: ASC 소유 구조**
 
