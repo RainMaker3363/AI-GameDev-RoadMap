@@ -111,8 +111,8 @@ Claude Code에는 `@ROADMAP.md D3 진행하자`처럼 날짜 라벨(D1~D9)로 �
 
 **D4 · 12/1(화), 2시간: ASC 소유 구조**
 
-- [ ] ASC의 Owner/Avatar 개념, Lyra가 PlayerState에 ASC를 둔 이유
-- [ ] LyraAbilitySet으로 어빌리티 · 이펙트 · 어트리뷰트가 부여되는 경로 추적
+- [x] ASC의 Owner/Avatar 개념, Lyra가 PlayerState에 ASC를 둔 이유
+- [x] LyraAbilitySet으로 어빌리티 · 이펙트 · 어트리뷰트가 부여되는 경로 추적
 
 **D5 · 12/2(수), 2시간: 어빌리티와 입력**
 

@@ -3,7 +3,7 @@
 > 새 Claude 대화나 Claude Code 세션이 이 자기계발 프로젝트를 이어받을 때 **가장 먼저 읽는 문서**.
 > 진행 상황이 바뀌면 "4. 현재 상태"만 갱신한다. 나머지는 결정이 바뀔 때만 고친다.
 
-마지막 갱신: 2026-11-30
+마지막 갱신: 2026-12-01
 
 ## 1. 나는 누구인가
 
@@ -42,7 +42,7 @@
 
 ## 4. 현재 상태
 
-- **단계 / 위치:** 0단계 2주차 D3 완료 (11/30). 다음은 D4 (12/1)
+- **단계 / 위치:** 0단계 2주차 D4 완료 (12/1). 다음은 D5 (12/2)
 - **설치 완료 (11/26 Claude Code가 명령으로 점검):**
   - UE 5.8.4 런처 엔진 → `C:/GameDev/Engines/UE_5.8` (엔진 소스 · 디버깅 심볼 확인)
   - VS 2026 Community 18.12.1 + MSVC 14.50 (14.52도 설치돼 있지만 UBT는 14.50.35740 선택. 첫 빌드 로그로 확인). "Unreal Engine 설치 관리자" 구성 요소는 런처 실행 중 1603 오류로 빼고 설치
@@ -54,10 +54,10 @@
   - Claude Code CLI가 PATH에 없음 (데스크톱 앱으로 사용 중). 필요하면 SETUP_GUIDE.md 1-5
   - 11/26 13:47에 Lyra rules DLL이 .NET 11을 참조하게 된 원인 미확인 (devlog W01)
 - **다음 할 일:**
-  1. D4 (12/1 화): ASC 소유 구조. 첫 BP는 `LyraHeroComponent.cpp:164` `InitializeAbilitySystem`의 실행 월드
-  2. D3 미확정 2건: P1(`LyraGameMode.cpp:360` 시점 값), Q2 지연 재실험(`lyra.chaos.ExperienceDelayLoad.MinSecs`)
+  1. D5 (12/2 수): 어빌리티와 입력. InputTag → `AbilityInputTagPressed` → `ProcessAbilityInput`
+  2. 미확정 4건: D3 P1(`LyraGameMode.cpp:360` 시점 값) · Q2 지연 재실험(`lyra.chaos.ExperienceDelayLoad.MinSecs`), D4 P1(InitAbilityActorInfo 3회 · 순서, `LyraAbilitySystemComponent.cpp:41`) · P5(`OnRep_ActivateAbilities` 범위)
   3. 입사 첫 주 확인 항목 메모: 회사 프로젝트의 리플리케이션 방식 (기본 NetDriver / ReplicationGraph / Iris) — Lyra는 RepGraph 꺼짐, Iris 0
-- **완료한 산출물:** 로드맵 레포 https://github.com/RainMaker3363/AI-GameDev-RoadMap (첫 커밋 0ea4584), Lyra 로컬 Git (0412ca7), Lyra 빌드(Development · DebugGame Editor), PIE 데디(서버 1 + 클라 2) 확인, GitHub 프로필 README, Claude 프로젝트 컨텍스트를 GitHub 연동으로 교체 (11/27), D1 복제 · RPC 실험 (Lyra `exp/replication-basics` 2a2788f, 11/28), D2 역할 실험 (3623c13, 11/29), D3 Lyra 시작 흐름 추적 (11/30, 코드 변경 없음)
+- **완료한 산출물:** 로드맵 레포 https://github.com/RainMaker3363/AI-GameDev-RoadMap (첫 커밋 0ea4584), Lyra 로컬 Git (0412ca7), Lyra 빌드(Development · DebugGame Editor), PIE 데디(서버 1 + 클라 2) 확인, GitHub 프로필 README, Claude 프로젝트 컨텍스트를 GitHub 연동으로 교체 (11/27), D1 복제 · RPC 실험 (Lyra `exp/replication-basics` 2a2788f, 11/28), D2 역할 실험 (3623c13, 11/29), D3 Lyra 시작 흐름 추적 (11/30, 코드 변경 없음), D4 ASC 소유 구조 · AbilitySet 부여 경로 추적 (12/1, 코드 변경 없음)
 - **막힌 점 / 결정 대기:** IDE 주력(Rider 추천)은 아직 확정 전
 - **최근 AI 실패에서 생긴 규칙:** Lyra `CLAUDE.md`에 4줄 (엔진 브레이크포인트는 본문 줄, watch는 멤버 변수 · UEDPIE 구분, RemoteRole만으로 복제 판단 금지, 엔진 표준 호출 순서 먼저 확인)
 

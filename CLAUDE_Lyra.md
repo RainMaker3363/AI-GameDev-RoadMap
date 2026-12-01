@@ -5,7 +5,7 @@
 
 ## 현재 진행
 
-- 현재: **0단계 2주차 · D3** (ROADMAP.md의 입사 전 스프린트 D1~D9. 진행하면 이 줄만 수정)
+- 현재: **0단계 2주차 · D4** (ROADMAP.md의 입사 전 스프린트 D1~D9. 진행하면 이 줄만 수정)
 - 입사일: 2026-12-07. 그 전까지 목표는 회사 코드의 GAS · 리플리케이션 코드를 읽고 추적할 수 있게 되는 것
 - 엔진 GAS 소스: `C:/GameDev/Engines/UE_5.8/Engine/Plugins/Runtime/GameplayAbilities/Source`
 - 작업 범위 추가 경로(로드맵 레포, 엔진 GAS 소스)는 `.claude/settings.local.json`의 `additionalDirectories`에 등록한다
