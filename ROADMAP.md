@@ -116,10 +116,10 @@ Claude Code에는 `@ROADMAP.md D3 진행하자`처럼 날짜 라벨(D1~D9)로 �
 
 **D5 · 12/2(수), 2시간: 어빌리티와 입력**
 
-- [ ] LyraGameplayAbility의 활성화 정책(OnInputTriggered, WhileInputActive, OnSpawn)과 활성화 그룹
-- [ ] 입력 → 태그 → 어빌리티 경로 추적 (InputConfig, InputComponent)
-- [ ] TagRelationshipMapping (어빌리티 간 차단 · 취소)
-- [ ] AbilityTask: 어빌리티가 몽타주 · 이벤트 · 입력을 기다리는 방식 (엔진 `AbilityTask.h`, Lyra `AbilityTask_WaitForInteractableTargets`). Task가 어빌리티 종료와 함께 정리되는 흐름
+- [x] LyraGameplayAbility의 활성화 정책(OnInputTriggered, WhileInputActive, OnSpawn)과 활성화 그룹
+- [x] 입력 → 태그 → 어빌리티 경로 추적 (InputConfig, InputComponent)
+- [x] TagRelationshipMapping (어빌리티 간 차단 · 취소)
+- [x] AbilityTask: 어빌리티가 몽타주 · 이벤트 · 입력을 기다리는 방식 (엔진 `AbilityTask.h`, Lyra `AbilityTask_WaitForInteractableTargets`). Task가 어빌리티 종료와 함께 정리되는 흐름
 
 **D6 · 12/3(목), 2시간: 이펙트와 데미지**
 
