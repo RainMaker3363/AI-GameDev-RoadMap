@@ -123,9 +123,9 @@ Claude Code에는 `@ROADMAP.md D3 진행하자`처럼 날짜 라벨(D1~D9)로 �
 
 **D6 · 12/3(목), 2시간: 이펙트와 데미지**
 
-- [ ] GameplayEffect 3종(Instant, Duration, Infinite), Stacking, Modifier vs Execution
-- [ ] 데미지 경로를 그림으로: 히트 → GE → DamageExecution → HealthSet → HealthComponent → 사망
-- [ ] GameplayCue: GE · 어빌리티에서 Cue 태그로 연출을 트리거하는 경로, Notify 종류(Static · Actor), 서버에서 클라로 전달되는 방식, Lyra Cue 매니저의 로딩 정책 (`LyraGameplayCueManager`)
+- [x] GameplayEffect 3종(Instant, Duration, Infinite), Stacking, Modifier vs Execution
+- [x] 데미지 경로를 그림으로: 히트 → GE → DamageExecution → HealthSet → HealthComponent → 사망
+- [x] GameplayCue: GE · 어빌리티에서 Cue 태그로 연출을 트리거하는 경로, Notify 종류(Static · Actor), 서버에서 클라로 전달되는 방식, Lyra Cue 매니저의 로딩 정책 (`LyraGameplayCueManager`)
 
 **D7 · 12/4(금), 2시간: 예측**
 
