@@ -129,8 +129,8 @@ Claude Code에는 `@ROADMAP.md D3 진행하자`처럼 날짜 라벨(D1~D9)로 �
 
 **D7 · 12/4(금), 2시간: 예측**
 
-- [ ] Prediction Key 개념, 로컬 예측 어빌리티와 서버 전용 어빌리티의 차이
-- [ ] RangedWeapon 어빌리티의 타겟 데이터 전송 · 서버 검증 흐름
+- [x] Prediction Key 개념, 로컬 예측 어빌리티와 서버 전용 어빌리티의 차이
+- [x] RangedWeapon 어빌리티의 타겟 데이터 전송 · 서버 검증 흐름
 - [ ] (선택) Equipment/Inventory의 FFastArraySerializer 구조 훑기
 
 **D8 · 12/5(토), 3시간: 디버깅 실습**
