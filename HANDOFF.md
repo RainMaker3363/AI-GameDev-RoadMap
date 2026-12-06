@@ -3,7 +3,7 @@
 > 새 Claude 대화나 Claude Code 세션이 이 자기계발 프로젝트를 이어받을 때 **가장 먼저 읽는 문서**.
 > 진행 상황이 바뀌면 "4. 현재 상태"만 갱신한다. 나머지는 결정이 바뀔 때만 고친다.
 
-마지막 갱신: 2026-12-05
+마지막 갱신: 2026-12-06
 
 ## 1. 나는 누구인가
 
@@ -42,7 +42,7 @@
 
 ## 4. 현재 상태
 
-- **단계 / 위치:** 0단계 2주차 D8 건너뜀 (12/5, A단계 일부만 진행). 다음은 D9 (12/6)
+- **단계 / 위치:** 0단계 2주차 완료 (12/6, D8 건너뜀). Lyra 분석 종료. 다음은 3주차 GasDediSample 세션 1
 - **설치 완료 (11/26 Claude Code가 명령으로 점검):**
   - UE 5.8.4 런처 엔진 → `C:/GameDev/Engines/UE_5.8` (엔진 소스 · 디버깅 심볼 확인)
   - VS 2026 Community 18.12.1 + MSVC 14.50 (14.52도 설치돼 있지만 UBT는 14.50.35740 선택. 첫 빌드 로그로 확인). "Unreal Engine 설치 관리자" 구성 요소는 런처 실행 중 1603 오류로 빼고 설치
@@ -54,12 +54,12 @@
   - Claude Code CLI가 PATH에 없음 (데스크톱 앱으로 사용 중). 필요하면 SETUP_GUIDE.md 1-5
   - 11/26 13:47에 Lyra rules DLL이 .NET 11을 참조하게 된 원인 미확인 (devlog W01)
 - **다음 할 일:**
-  1. D9 (12/6 일, 2시간): GAS · 데디 치트시트, "새 프로젝트에서 먼저 볼 곳", AI 실패 노트 정리, 2주차 주간 일지, 스프린트 회고
+  1. 3주차 (12/7~12/13, 입사 첫 주, 주 3~4시간, 회사 적응 우선): GasDediSample 세션 1 — 레포 생성(SETUP_GUIDE.md 5번), PS에 ASC + AttributeSet, 서버 · 클라 초기화. Lyra `CLAUDE.md` "실패에서 추가된 규칙" 4줄을 `CLAUDE_GasDediSample.md`로 이관
   2. 미확정 항목은 GasDediSample 실습에서 확인: 세션1 D3 P1 · D4 P1 · P5 / 세션2 D6 Cue 경로 · GE 설정 · D7 거절 데미지 / 세션3 D5 Q1 · 점프 종료 · D8 쿨다운 GE 색 · Insights. D3 Q2(Experience 지연)는 Lyra 전용이라 보류
-  3. 입사 첫 주 확인 항목 메모: 회사 프로젝트의 리플리케이션 방식 (기본 NetDriver / ReplicationGraph / Iris) — Lyra는 RepGraph 꺼짐, Iris 0. 히트 판정 서버 검증 방식 — Lyra는 클라 신뢰 (`bIsTargetDataValid = true`)
-- **완료한 산출물:** 로드맵 레포 https://github.com/RainMaker3363/AI-GameDev-RoadMap (첫 커밋 0ea4584), Lyra 로컬 Git (0412ca7), Lyra 빌드(Development · DebugGame Editor), PIE 데디(서버 1 + 클라 2) 확인, GitHub 프로필 README, Claude 프로젝트 컨텍스트를 GitHub 연동으로 교체 (11/27), D1 복제 · RPC 실험 (Lyra `exp/replication-basics` 2a2788f, 11/28), D2 역할 실험 (3623c13, 11/29), D3 Lyra 시작 흐름 추적 (11/30, 코드 변경 없음), D4 ASC 소유 구조 · AbilitySet 부여 경로 추적 (12/1, 코드 변경 없음), D5 입력 → 어빌리티 · AbilityTask · TagRelationshipMapping 추적 (12/2, 코드 변경 없음), D6 데미지 경로 · GameplayCue 추적 (12/3, 코드 변경 없음), D7 예측 키 · TargetData 흐름 실험 (12/4, 코드 변경 없음)
+  3. 입사 첫 주 확인 항목 메모: 회사 프로젝트의 리플리케이션 방식 (기본 NetDriver / ReplicationGraph / Iris) — Lyra는 RepGraph 꺼짐, Iris 0. 히트 판정 서버 검증 방식 — Lyra는 클라 신뢰 (`bIsTargetDataValid = true`). 치트시트 4번 "먼저 볼 곳" 참고 (`notes/GAS_Dedi_CheatSheet.md`)
+- **완료한 산출물:** 로드맵 레포 https://github.com/RainMaker3363/AI-GameDev-RoadMap (첫 커밋 0ea4584), Lyra 로컬 Git (0412ca7), Lyra 빌드(Development · DebugGame Editor), PIE 데디(서버 1 + 클라 2) 확인, GitHub 프로필 README, Claude 프로젝트 컨텍스트를 GitHub 연동으로 교체 (11/27), D1 복제 · RPC 실험 (Lyra `exp/replication-basics` 2a2788f, 11/28), D2 역할 실험 (3623c13, 11/29), D3 Lyra 시작 흐름 추적 (11/30, 코드 변경 없음), D4 ASC 소유 구조 · AbilitySet 부여 경로 추적 (12/1, 코드 변경 없음), D5 입력 → 어빌리티 · AbilityTask · TagRelationshipMapping 추적 (12/2, 코드 변경 없음), D6 데미지 경로 · GameplayCue 추적 (12/3, 코드 변경 없음), D7 예측 키 · TargetData 흐름 실험 (12/4, 코드 변경 없음), D9 GAS · 데디 치트시트 `notes/GAS_Dedi_CheatSheet.md` · W02 AI 실패 6건 정리 (12/6)
 - **막힌 점 / 결정 대기:** IDE 주력(Rider 추천)은 아직 확정 전
-- **최근 AI 실패에서 생긴 규칙:** Lyra `CLAUDE.md`에 4줄 (엔진 브레이크포인트는 본문 줄, watch는 멤버 변수 · UEDPIE 구분, RemoteRole만으로 복제 판단 금지, 엔진 표준 호출 순서 먼저 확인)
+- **최근 AI 실패에서 생긴 규칙:** Lyra `CLAUDE.md`에 4줄 (엔진 브레이크포인트는 본문 줄, watch는 멤버 변수 · UEDPIE 구분, RemoteRole만으로 복제 판단 금지, 엔진 표준 호출 순서 먼저 확인), 공통 `CLAUDE.md`에 2줄 (출력 의미는 조건 먼저 확인, 추측 전 확인 값 제시)
 
 ## 5. 파일 지도
 
@@ -75,6 +75,7 @@
 | CLAUDE.md (레포 루트) | 로드맵 레포에서 Claude Code가 따르는 규칙 | Claude Code |
 | CLAUDE_GameDev.md | `C:/GameDev/CLAUDE.md`(공통 규칙)의 원본 | Claude Code |
 | devlog/W01.md ... | 세션 로그 (레포에만 존재) | Claude Code가 작성 |
+| notes/GAS_Dedi_CheatSheet.md | 0단계 산출물. GAS · 데디 치트시트 (Lyra 기준, 회사 정보 없음) | 둘 다 |
 
 - 같은 내용의 Claude 문서 "AI 활용 제너럴리스트 로드맵"(https://claude.ai/artifact/98AcLan6u1ZeUGA7S1uy5D)은 보기용이다. 내용이 다르면 **ROADMAP.md가 기준**이다.
 
