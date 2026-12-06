@@ -42,7 +42,7 @@
 
 ## 4. 현재 상태
 
-- **단계 / 위치:** 0단계 2주차 완료 (12/6, D8 건너뜀). Lyra 분석 종료. 다음은 3주차 GasDediSample 세션 1
+- **단계 / 위치:** 0단계 3주차. GasDediSample 세션 1 진행 중 (12/6 세팅 완료, 코드 작업은 12/7부터). 2주차는 12/6 완료 (D8 건너뜀)
 - **설치 완료 (11/26 Claude Code가 명령으로 점검):**
   - UE 5.8.4 런처 엔진 → `C:/GameDev/Engines/UE_5.8` (엔진 소스 · 디버깅 심볼 확인)
   - VS 2026 Community 18.12.1 + MSVC 14.50 (14.52도 설치돼 있지만 UBT는 14.50.35740 선택. 첫 빌드 로그로 확인). "Unreal Engine 설치 관리자" 구성 요소는 런처 실행 중 1603 오류로 빼고 설치
@@ -54,10 +54,11 @@
   - Claude Code CLI가 PATH에 없음 (데스크톱 앱으로 사용 중). 필요하면 SETUP_GUIDE.md 1-5
   - 11/26 13:47에 Lyra rules DLL이 .NET 11을 참조하게 된 원인 미확인 (devlog W01)
 - **다음 할 일:**
-  1. 3주차 (12/7~12/13, 입사 첫 주, 주 3~4시간, 회사 적응 우선): GasDediSample 세션 1 — 레포 생성(SETUP_GUIDE.md 5번), PS에 ASC + AttributeSet, 서버 · 클라 초기화. Lyra `CLAUDE.md` "실패에서 추가된 규칙" 4줄을 `CLAUDE_GasDediSample.md`로 이관
-  2. 미확정 항목은 GasDediSample 실습에서 확인: 세션1 D3 P1 · D4 P1 · P5 / 세션2 D6 Cue 경로 · GE 설정 · D7 거절 데미지 / 세션3 D5 Q1 · 점프 종료 · D8 쿨다운 GE 색 · Insights. D3 Q2(Experience 지연)는 Lyra 전용이라 보류
-  3. 입사 첫 주 확인 항목 메모: 회사 프로젝트의 리플리케이션 방식 (기본 NetDriver / ReplicationGraph / Iris) — Lyra는 RepGraph 꺼짐, Iris 0. 히트 판정 서버 검증 방식 — Lyra는 클라 신뢰 (`bIsTargetDataValid = true`). 치트시트 4번 "먼저 볼 곳" 참고 (`notes/GAS_Dedi_CheatSheet.md`)
-- **완료한 산출물:** 로드맵 레포 https://github.com/RainMaker3363/AI-GameDev-RoadMap (첫 커밋 0ea4584), Lyra 로컬 Git (0412ca7), Lyra 빌드(Development · DebugGame Editor), PIE 데디(서버 1 + 클라 2) 확인, GitHub 프로필 README, Claude 프로젝트 컨텍스트를 GitHub 연동으로 교체 (11/27), D1 복제 · RPC 실험 (Lyra `exp/replication-basics` 2a2788f, 11/28), D2 역할 실험 (3623c13, 11/29), D3 Lyra 시작 흐름 추적 (11/30, 코드 변경 없음), D4 ASC 소유 구조 · AbilitySet 부여 경로 추적 (12/1, 코드 변경 없음), D5 입력 → 어빌리티 · AbilityTask · TagRelationshipMapping 추적 (12/2, 코드 변경 없음), D6 데미지 경로 · GameplayCue 추적 (12/3, 코드 변경 없음), D7 예측 키 · TargetData 흐름 실험 (12/4, 코드 변경 없음), D9 GAS · 데디 치트시트 `notes/GAS_Dedi_CheatSheet.md` · W02 AI 실패 6건 정리 (12/6)
+  1. 3주차 (12/7~12/13, 입사 첫 주, 주 3~4시간, 회사 적응 우선): GasDediSample 세션 1 이어서 (브랜치 `w03/asc-setup`, 뼈대 73b6f7c). `GasDediSampleCharacter.cpp`의 TODO 두 곳(`PossessedBy` · `OnRep_PlayerState` → `InitAbilityActorInfo(PS, this)`)을 직접 작성 → 빌드 → PIE 데디(클라 2)로 InitAbilityActorInfo 호출 경로 확인. 5.8은 ASC `OwnerActor` · `AvatarActor`가 복제되고 `OnRep_OwningActor`(AbilitySystemComponent_Abilities.cpp:263)도 Init을 호출하므로 클라 경로가 3개 (InitializeComponent / OnRep_PlayerState / OnRep_OwningActor)
+  2. 미확정 항목은 GasDediSample 실습에서 확인: 세션1 D3 P1 · D4 P1 · P5 / 세션2 D6 Cue 경로 · GE 설정 · D7 거절 데미지 / 세션3 D5 Q1 · 점프 종료 · D8 쿨다운 GE 색 · Insights. D3 Q2(Experience 지연)는 Lyra 전용이라 보류. 세션 1의 `OnRep_ActivateAbilities`는 AbilitySet이 생기는 세션 2 초반으로 이동. "지연 스폰" 항목은 템플릿이 지연 스폰이 아니라(GameModeBase.cpp:1231) 비지연 스폰 기준으로 확인
+  3. GasDediSample GitHub 레포 생성(웹, 공개 여부 결정) 후 첫 push. 로드맵 레포도 미push 커밋 있음
+  4. 입사 첫 주 확인 항목 메모: 회사 프로젝트의 리플리케이션 방식 (기본 NetDriver / ReplicationGraph / Iris) — Lyra는 RepGraph 꺼짐, Iris 0. 히트 판정 서버 검증 방식 — Lyra는 클라 신뢰 (`bIsTargetDataValid = true`). 치트시트 4번 "먼저 볼 곳" 참고 (`notes/GAS_Dedi_CheatSheet.md`)
+- **완료한 산출물:** 로드맵 레포 https://github.com/RainMaker3363/AI-GameDev-RoadMap (첫 커밋 0ea4584), Lyra 로컬 Git (0412ca7), Lyra 빌드(Development · DebugGame Editor), PIE 데디(서버 1 + 클라 2) 확인, GitHub 프로필 README, Claude 프로젝트 컨텍스트를 GitHub 연동으로 교체 (11/27), D1 복제 · RPC 실험 (Lyra `exp/replication-basics` 2a2788f, 11/28), D2 역할 실험 (3623c13, 11/29), D3 Lyra 시작 흐름 추적 (11/30, 코드 변경 없음), D4 ASC 소유 구조 · AbilitySet 부여 경로 추적 (12/1, 코드 변경 없음), D5 입력 → 어빌리티 · AbilityTask · TagRelationshipMapping 추적 (12/2, 코드 변경 없음), D6 데미지 경로 · GameplayCue 추적 (12/3, 코드 변경 없음), D7 예측 키 · TargetData 흐름 실험 (12/4, 코드 변경 없음), D9 GAS · 데디 치트시트 `notes/GAS_Dedi_CheatSheet.md` · W02 AI 실패 6건 정리 (12/6), GasDediSample 로컬 레포 (main 44d1a96: Third Person 템플릿 · Variant 제거 · GAS 모듈 / `w03/asc-setup` 73b6f7c: PS에 ASC · AttributeSet 뼈대), 로드맵 bf3cae6 (SETUP_GUIDE 5번 · CLAUDE_GasDediSample 갱신) (12/6)
 - **막힌 점 / 결정 대기:** IDE 주력(Rider 추천)은 아직 확정 전
 - **최근 AI 실패에서 생긴 규칙:** Lyra `CLAUDE.md`에 4줄 (엔진 브레이크포인트는 본문 줄, watch는 멤버 변수 · UEDPIE 구분, RemoteRole만으로 복제 판단 금지, 엔진 표준 호출 순서 먼저 확인), 공통 `CLAUDE.md`에 2줄 (출력 의미는 조건 먼저 확인, 추측 전 확인 값 제시)
 
