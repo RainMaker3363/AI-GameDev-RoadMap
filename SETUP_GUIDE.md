@@ -333,10 +333,11 @@ Claude Code 안에서 엔진 GAS 소스와 로드맵 레포를 작업 범위에 
 
 ## 5. 미니 프로젝트 세팅 (3주차)
 
-- [ ] `C:/GameDev/Projects/GasDediSample`에 빈 C++ 프로젝트 생성 (Blank, C++, 엔진 5.8)
+- [ ] `C:/GameDev/Projects/GasDediSample`에 C++ 프로젝트 생성 (Third Person, C++, 엔진 5.8. 캐릭터 · 이동 · 입력 뼈대용)
+- [ ] 템플릿 Variant 제거: `Source/<모듈>/Variant_*`, `Content/Variant_*`, `Content/__ExternalActors__/Variant_*`, `Content/__ExternalObjects__/Variant_*`, `Build.cs`의 Variant include 경로 (첫 커밋 전에. LFS 히스토리에 남지 않게)
 - [ ] `.gitignore`, `.gitattributes`(아래) 추가
 - [ ] `CLAUDE_GasDediSample.md`를 `CLAUDE.md`로 이름 바꿔 추가
-- [ ] CLAUDE_Lyra.md의 "실패에서 추가된 규칙"을 새 CLAUDE.md로 옮기기
+- [ ] Lyra 폴더 `CLAUDE.md`의 "실패에서 추가된 규칙"을 새 CLAUDE.md로 옮기기
 - [ ] README.md에 ROADMAP.md의 README 템플릿 넣기 (실행 방법에 **엔진 버전 5.8** 명시)
 - [ ] GitHub에 공개 레포 생성 후 첫 푸시
 
@@ -357,7 +358,11 @@ Plugins/**/Intermediate/
 *.slnx
 *.suo
 *.VC.db
+*.DotSettings.user
 .claude/settings.local.json
+
+# Rider가 프로젝트에 설치한 RiderLink
+Plugins/Developer/RiderLink/
 ```
 
 `.gitattributes` (언리얼 바이너리 에셋은 LFS로)
